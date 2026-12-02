@@ -2,6 +2,8 @@
 
 A simple and user-friendly Todo Application built using React.js and Redux Toolkit. This project helps users manage their daily tasks with an interactive interface and efficient state management.
 
+# Live Demo - https://react-redux-todo-app-alpha.vercel.app/
+
 ## Features
 
 - Add new tasks
